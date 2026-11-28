@@ -86,7 +86,7 @@
                 "open_issues": 5,
                 "owner": "sdushantha",
                 "repo": "qr-filetransfer",
-                "stars": 1032,
+                "stars": 1033,
                 "topics": [
                   "command-line-tool",
                   "file-sharing",
@@ -429,7 +429,7 @@
                 "open_issues": 44,
                 "owner": "zpao",
                 "repo": "qrcode.react",
-                "stars": 4295,
+                "stars": 4297,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:34:16.677Z"
@@ -534,7 +534,7 @@
                 "open_issues": 68,
                 "owner": "x-hw",
                 "repo": "amazing-qr",
-                "stars": 10867,
+                "stars": 10869,
                 "topics": [
                   "amazing",
                   "gif",
@@ -681,11 +681,11 @@
                 "id": 13537369,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-19T18:10:30Z",
-                "open_issues": 28,
+                "last_commit": "2026-11-28T19:32:34Z",
+                "open_issues": 27,
                 "owner": "Shane32",
                 "repo": "QRCoder",
-                "stars": 5184,
+                "stars": 5182,
                 "topics": [
                   "barcode",
                   "c-sharp",
@@ -781,7 +781,7 @@
                 "open_issues": 0,
                 "owner": "endroid",
                 "repo": "qr-code",
-                "stars": 4826,
+                "stars": 4827,
                 "topics": [
                   "data-uri",
                   "factory",
@@ -838,7 +838,7 @@
                 "open_issues": 10,
                 "owner": "Bacon",
                 "repo": "BaconQrCode",
-                "stars": 2114,
+                "stars": 2115,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:34:16.677Z"
@@ -879,7 +879,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:44:04.754Z",
+    "last_updated": "2026-11-28T21:46:00.289Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome QR code libraries, software and resources",
