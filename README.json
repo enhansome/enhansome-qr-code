@@ -21,7 +21,7 @@
                 "open_issues": 15,
                 "owner": "gokulkrishh",
                 "repo": "qrcodescan.in",
-                "stars": 286,
+                "stars": 287,
                 "topics": [
                   "app",
                   "progressive-web-app",
@@ -226,7 +226,7 @@
                 "open_issues": 71,
                 "owner": "fukuchi",
                 "repo": "libqrencode",
-                "stars": 3054,
+                "stars": 3055,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:34:16.677Z"
@@ -254,7 +254,7 @@
                 "open_issues": 14,
                 "owner": "nayuki",
                 "repo": "QR-Code-generator",
-                "stars": 6849,
+                "stars": 6850,
                 "topics": [
                   "c",
                   "c-plus-plus",
@@ -393,7 +393,7 @@
                 "open_issues": 98,
                 "owner": "cozmo",
                 "repo": "jsQR",
-                "stars": 4049,
+                "stars": 4050,
                 "topics": [
                   "qr",
                   "qr-code",
@@ -534,7 +534,7 @@
                 "open_issues": 68,
                 "owner": "x-hw",
                 "repo": "amazing-qr",
-                "stars": 10869,
+                "stars": 10868,
                 "topics": [
                   "amazing",
                   "gif",
@@ -681,11 +681,11 @@
                 "id": 13537369,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-28T19:32:34Z",
-                "open_issues": 27,
+                "last_commit": "2026-11-29T00:38:59Z",
+                "open_issues": 30,
                 "owner": "Shane32",
                 "repo": "QRCoder",
-                "stars": 5182,
+                "stars": 5183,
                 "topics": [
                   "barcode",
                   "c-sharp",
@@ -722,7 +722,7 @@
                 "open_issues": 251,
                 "owner": "bingoogolapple",
                 "repo": "BGAQRCode-Android",
-                "stars": 8002,
+                "stars": 8001,
                 "topics": [
                   "qrcode",
                   "qrcode-android",
@@ -879,7 +879,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:46:00.289Z",
+    "last_updated": "2026-11-29T21:47:22.263Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome QR code libraries, software and resources",
