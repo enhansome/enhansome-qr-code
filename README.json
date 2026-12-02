@@ -56,10 +56,10 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2026-11-22T12:58:16Z",
-                "open_issues": 10,
+                "open_issues": 11,
                 "owner": "claudiodangelis",
                 "repo": "qrcp",
-                "stars": 10539,
+                "stars": 10540,
                 "topics": [
                   "cli",
                   "command-line",
@@ -254,7 +254,7 @@
                 "open_issues": 14,
                 "owner": "nayuki",
                 "repo": "QR-Code-generator",
-                "stars": 6850,
+                "stars": 6851,
                 "topics": [
                   "c",
                   "c-plus-plus",
@@ -429,7 +429,7 @@
                 "open_issues": 44,
                 "owner": "zpao",
                 "repo": "qrcode.react",
-                "stars": 4297,
+                "stars": 4298,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:34:16.677Z"
@@ -534,7 +534,7 @@
                 "open_issues": 68,
                 "owner": "x-hw",
                 "repo": "amazing-qr",
-                "stars": 10869,
+                "stars": 10871,
                 "topics": [
                   "amazing",
                   "gif",
@@ -681,8 +681,8 @@
                 "id": 13537369,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-30T21:15:00Z",
-                "open_issues": 27,
+                "last_commit": "2026-12-02T06:17:27Z",
+                "open_issues": 39,
                 "owner": "Shane32",
                 "repo": "QRCoder",
                 "stars": 5183,
@@ -781,7 +781,7 @@
                 "open_issues": 0,
                 "owner": "endroid",
                 "repo": "qr-code",
-                "stars": 4828,
+                "stars": 4827,
                 "topics": [
                   "data-uri",
                   "factory",
@@ -838,7 +838,7 @@
                 "open_issues": 10,
                 "owner": "Bacon",
                 "repo": "BaconQrCode",
-                "stars": 2116,
+                "stars": 2115,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:34:16.677Z"
@@ -879,7 +879,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:43:47.177Z",
+    "last_updated": "2026-12-02T12:29:31.720Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome QR code libraries, software and resources",
@@ -888,7 +888,7 @@
       "language": null,
       "license": "CC-BY-SA-4.0",
       "last_commit": "2026-02-13T15:39:11Z",
-      "open_issues": 35,
+      "open_issues": 36,
       "owner": "make-github-pseudonymous-again",
       "repo": "awesome-qr-code",
       "stars": 157,
